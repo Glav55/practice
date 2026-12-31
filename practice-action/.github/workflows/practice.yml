@@ -1,5 +1,6 @@
 name: Practice
 on: [push, workflow_dispatch]
+  branches: [main]
 jobs:
   lint:
     runs-on: ubuntu-latest
