@@ -8,6 +8,7 @@ jobs:
       - name: Run linter
         uses: actions/checkout@v3
       - name: Install NodeJS
+      - name: Install dependencies
         uses: actions/setup-node@v3   
         run: echo "Running linter..."
   test:
